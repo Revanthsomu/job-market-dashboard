@@ -1,0 +1,451 @@
+id,search_role,title,company,location,salary_min,salary_max,created,city,salary_avg,skill_python,skill_sql,skill_excel,skill_power bi,skill_tableau,skill_java,skill_machine learning,skill_aws,skill_pandas,skill_statistics,fresher_friendly
+4686704238,data analyst,Data Analyst,,"Thiruvananthapuram, Kerala",,,2024-05-10 07:38:46+00:00,Thiruvananthapuram,,False,False,False,False,False,False,False,False,False,False,False
+5955041425,data analyst,Data Analyst,Rentomojo,"Bangalore, Karnataka",800000.0,1000000.0,2026-11-06 08:53:55+00:00,Bangalore,900000.0,False,True,False,False,False,False,False,False,False,False,False
+5918133861,data analyst,Data Analyst,GreedyGame,"Bangalore, Karnataka",1200000.0,1600000.0,2026-10-08 07:35:23+00:00,Bangalore,1400000.0,False,False,False,False,False,False,False,False,False,False,False
+5930601927,data analyst,Data Analyst,GoTymeX,India,,,2026-10-16 17:44:37+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5912922283,data analyst,Data Analyst,Mrsool,India,,,2026-10-06 02:18:21+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5993596883,data analyst,Data Analyst,Arminus,India,,,2026-12-08 00:29:04+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5986633954,data analyst,Data Analyst,Acme Services Private Limited,"Richmond Town, Bangalore",1900000.0,2000000.0,2026-12-03 00:27:21+00:00,Richmond Town,1950000.0,True,True,False,False,False,False,False,False,True,False,False
+5969568911,data analyst,Data Analyst,Eurofins GSC IT DC,"Bangalore, Karnataka",,,2026-11-18 06:48:50+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+5986637553,data analyst,DATA ANALYST,Training Basket,"Palla, North West Delhi",20000.0,30000.0,2026-12-03 00:50:30+00:00,Palla,25000.0,False,False,True,False,False,False,False,False,False,False,False
+5983734064,data analyst,Data Analyst,Smiths Detection,"Bangalore, Karnataka",,,2026-12-01 07:05:49+00:00,Bangalore,,False,True,False,True,False,False,False,False,False,False,False
+5819873638,data analyst,Data Analyst/ Senior Data Analyst,Dynata,"Noida, Ghaziabad",,,2026-07-29 20:47:45+00:00,Noida,,False,False,True,False,False,False,False,False,False,False,False
+5987275019,data analyst,Data Analyst / Senior Data Analyst,Rhythm Innovations,"Bhubaneswar, Khordha",,,2026-12-03 10:24:51+00:00,Bhubaneswar,,False,False,False,False,False,False,False,False,False,False,False
+1993882092,data analyst,Data Analyst,SveltetechTechnologies Pvt Ltd,"Delhi, India",0.0,300000.0,2021-02-15 04:27:43+00:00,Delhi,150000.0,False,False,False,False,False,False,False,False,False,False,False
+5146507084,data analyst,Data Analyst,Amicus Therapeutics,"Bangalore, Karnataka",,,2025-04-16 01:41:37+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+4514376622,data analyst,Data Analyst,Qrata,"Delhi, India",1000000.0,1200000.0,2024-01-07 15:08:07+00:00,Delhi,1100000.0,False,False,False,False,False,False,False,False,False,False,False
+5744868780,data analyst,Data Analyst,Amicus India,"Bangalore, Karnataka",,,2026-05-30 02:27:15+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+5981276180,data analyst,Data Analyst,Vitrina.AI,"Mumbai, Maharashtra",,,2026-11-28 09:20:57+00:00,Mumbai,,False,False,False,False,False,False,False,False,False,False,False
+4514376189,data analyst,Data Analyst,Qrata,"Delhi, India",800000.0,1300000.0,2024-01-07 15:07:49+00:00,Delhi,1050000.0,False,False,False,False,False,False,False,False,False,False,False
+5963443116,data analyst,Data Analyst,Acurus Solutions,"Royapettah, Chennai",,,2026-11-12 22:09:13+00:00,Royapettah,,False,True,True,False,False,False,False,False,False,False,False
+4966721625,data analyst,Data Analyst,Fatakpay,India,800000.0,1500000.0,2024-12-07 13:03:54+00:00,India,1150000.0,False,False,True,False,False,False,False,False,False,False,False
+5996269693,data analyst,Data Analyst,Foundation SVKM,India,,,2026-12-09 22:30:33+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+1171509680,data analyst,Data Analyst,Malaysian Global Innovation and Creativity Centre,India,500000.0,1000000.0,2019-06-05 21:12:29+00:00,India,750000.0,False,False,False,False,False,False,False,False,False,False,False
+1712428599,data analyst,Data Analyst,Namaste Credit,"Bangalore, Karnataka",500000.0,1000000.0,2020-09-19 01:45:32+00:00,Bangalore,750000.0,False,False,False,False,False,False,False,False,False,False,False
+5503836577,data analyst,Data Analyst,NAVVYASA CONSULTING PRIVATE LIMITED,India,,,2025-11-20 00:58:08+00:00,India,,True,True,False,False,False,False,False,False,False,False,False
+5919356989,data analyst,Data Analyst,The Simpsons,India,,,2026-10-08 22:04:53+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5977109788,data analyst,Data Analyst,FE fundinfo,"Chennai, Tamil Nadu",,,2026-11-24 18:21:13+00:00,Chennai,,False,False,False,False,False,False,False,False,False,False,False
+5503284671,data analyst,Data Analyst,Intelliatx Therapeutics,"Bangalore, Karnataka",,,2025-11-19 22:19:09+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+5889560006,data analyst,Data Analyst,MedTourEasy,India,600000.0,600000.0,2026-09-18 21:52:19+00:00,India,600000.0,False,False,False,False,False,False,False,False,False,False,False
+4993547435,data analyst,Data Analyst,RegisterKaro,India,400000.0,1000000.0,2025-01-01 11:53:10+00:00,India,700000.0,True,False,False,False,False,False,False,False,False,False,False
+5989783492,data analyst,Data Analyst,India’s first online school,"Bangalore, Karnataka",,,2026-12-04 22:07:50+00:00,Bangalore,,False,False,True,False,False,False,False,False,False,False,False
+2500155500,data analyst,Data Analyst,Reality Premedia Services Pvt Ltd,"Pune, Maharashtra",0.0,800000.0,2021-09-29 05:01:45+00:00,Pune,400000.0,True,True,False,False,True,False,False,False,False,False,False
+5532438214,data analyst,Data Analyst,Sagility,India,,,2025-12-07 22:44:33+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5923259874,data analyst,Data Analyst,Indium Software,India,250000.0,800000.0,2026-10-11 16:59:57+00:00,India,525000.0,True,True,False,False,False,False,False,False,False,False,False
+4855397054,data analyst,data analyst,Epik Solutions,India,50000.0,700000.0,2024-09-07 11:25:36+00:00,India,375000.0,False,False,False,False,False,False,False,False,False,False,False
+2853927974,data analyst,Data Analyst,Multi Recruit,"Bangalore, Karnataka",1200000.0,1400000.0,2022-01-30 04:34:26+00:00,Bangalore,1300000.0,False,False,False,False,False,False,False,False,False,False,False
+5727143467,data analyst,Data Analyst,Mantras2Success,"Ahmedabad, Gujarat",500000.0,900000.0,2026-05-13 02:04:45+00:00,Ahmedabad,700000.0,True,True,False,False,False,False,False,False,False,False,False
+5336689191,data analyst,Data Analyst,EWU,"Coimbatore, Tamil Nadu",400000.0,700000.0,2025-08-04 05:33:07+00:00,Coimbatore,550000.0,False,False,False,False,True,False,False,False,False,False,False
+2433361449,data analyst,Data Analyst,MSMEx,"Mumbai, Maharashtra",0.0,1200000.0,2021-09-05 02:42:02+00:00,Mumbai,600000.0,False,False,False,False,False,False,False,False,False,False,False
+2449398766,data analyst,Data Analyst,Syrencloud,"Hyderabad, Telangana",0.0,800000.0,2021-09-11 02:17:17+00:00,Hyderabad,400000.0,False,True,False,False,False,False,False,False,False,False,False
+2890608757,data analyst,Data Analyst,Fragma Data Systems,India,600000.0,800000.0,2022-02-12 04:45:18+00:00,India,700000.0,False,True,False,False,False,False,False,False,False,False,False
+4686704927,data analyst,Data Analyst,,"Vadodara, Gujarat",,,2024-05-10 07:38:51+00:00,Vadodara,,False,False,False,False,False,False,False,False,False,False,False
+5963447811,data analyst,Data Analyst,Zypp Electric,India,,,2026-11-12 22:11:24+00:00,India,,True,True,False,False,False,False,False,False,False,False,False
+5987239980,data analyst,Data Analyst,ascendion,"Bangalore, Karnataka",,,2026-12-03 09:43:44+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+4715697356,data analyst,Data analyst,Sadup Softech,"Bangalore, Karnataka",1200000.0,1500000.0,2024-06-01 09:41:50+00:00,Bangalore,1350000.0,True,True,True,False,False,False,False,False,False,False,False
+5800765376,data analyst,Data Analyst,Jetking Technologies Private Limited,"Noida, Ghaziabad",20000.0,25000.0,2026-07-15 10:21:31+00:00,Noida,22500.0,False,True,True,True,True,False,False,False,False,True,False
+2403881225,data analyst,Data Analyst,Multi Recruit,"Bangalore, Karnataka",500000.0,1500000.0,2021-08-24 22:37:13+00:00,Bangalore,1000000.0,False,False,False,False,False,False,True,False,False,False,False
+2539490267,data analyst,Data Analyst,Graphene Services Pte Ltd,"Bangalore, Karnataka",,,2021-10-13 05:52:44+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+5681009000,data analyst,Data Analyst,Wissen Technology,"Bangalore, Karnataka",,,2026-03-28 11:28:26+00:00,Bangalore,,True,True,False,False,False,False,False,False,True,False,False
+5814494533,data analyst,Data Analyst,EXL,"Pune, Maharashtra",,,2026-07-25 03:27:49+00:00,Pune,,True,True,False,False,False,False,False,False,False,False,False
+5961897574,data analyst,Data Analyst,Akido,"Chennai, Tamil Nadu",,,2026-11-11 22:28:16+00:00,Chennai,,False,True,True,False,False,False,False,False,False,False,False
+5602825903,data analyst,Data Analyst,Hunarstreet Technologies Pvt Ltd,"Vadodara, Gujarat",600000.0,800000.0,2026-01-28 11:24:00+00:00,Vadodara,700000.0,False,False,False,False,False,False,False,False,False,False,False
+5549594782,data analyst,Data Analyst,Highfly Sourcing,India,1500000.0,2500000.0,2025-12-20 11:07:17+00:00,India,2000000.0,False,False,False,False,False,False,False,False,False,False,False
+5706462425,data analyst,Data Analyst,Cytiva Life Science,"Bangalore, Karnataka",,,2026-04-22 01:59:28+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+4344578568,data analyst,Data Analyst,Jobdost,"Bangalore, Karnataka",0.0,500000.0,2023-10-02 13:22:30+00:00,Bangalore,250000.0,False,False,False,False,False,False,False,False,False,False,False
+5852342307,data analyst,Data Analyst,Straatix Partners,"Bangalore, Karnataka",2500000.0,3500000.0,2026-08-22 16:04:47+00:00,Bangalore,3000000.0,False,False,False,False,False,False,False,False,False,False,False
+5592093935,data analyst,Data Analyst,Hunarstreet Technologies Pvt Ltd,"Gujarat, India",60000.0,700000.0,2026-01-20 11:16:34+00:00,Gujarat,380000.0,False,False,False,False,False,False,False,False,False,False,False
+5899555543,data analyst,Data Analyst,Uniabroad,India,500000.0,2500000.0,2026-09-26 16:20:45+00:00,India,1500000.0,False,False,False,False,False,False,False,False,False,False,False
+3337906172,data analyst,Data Analyst,Mr n Mrs Pet,"Jaipur, Rajasthan",100000.0,300000.0,2022-07-22 06:48:32+00:00,Jaipur,200000.0,False,False,False,False,False,False,False,False,False,False,False
+5904030865,data analyst,Data Analyst,Trellance,India,,,2026-09-30 21:06:30+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5970546914,data analyst,Data Analyst,Redwood Software,"Hyderabad, Telangana",,,2026-11-18 22:23:34+00:00,Hyderabad,,False,False,False,False,False,False,False,False,False,False,False
+5991074694,data analyst,Data Analyst,Entain,"Hyderabad, Telangana",,,2026-12-05 18:18:57+00:00,Hyderabad,,False,False,False,False,False,False,False,False,False,False,False
+5972370915,data analyst,Data Analyst,Gururo,"Bangalore, Karnataka",,,2026-11-20 09:33:51+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+5973095658,data analyst,Data Analyst,Gururo,India,,,2026-11-20 22:22:46+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5762286343,data analyst,Data Analyst,Wissen Technology,"Bangalore, Karnataka",,,2026-06-13 13:33:59+00:00,Bangalore,,True,True,True,True,False,False,False,False,False,False,False
+1762829126,data analyst,Data Analyst,Awign,"Bangalore, Karnataka",400000.0,700000.0,2020-10-15 02:16:09+00:00,Bangalore,550000.0,False,False,False,False,False,False,False,False,False,False,False
+5889572874,data analyst,Data Analyst,Joinfleek,"Bangalore, Karnataka",600000.0,600000.0,2026-09-18 21:57:43+00:00,Bangalore,600000.0,False,False,False,False,False,False,False,False,False,False,False
+4514376058,data analyst,Data Analyst,Qrata,"Mumbai, Maharashtra",500000.0,1000000.0,2024-01-07 15:07:43+00:00,Mumbai,750000.0,False,False,False,False,False,False,False,False,False,False,False
+2572832371,data analyst,Data Analyst,BitClass,"Bangalore, Karnataka",0.0,1600000.0,2021-10-24 04:00:25+00:00,Bangalore,800000.0,False,False,False,False,False,False,False,False,False,False,False
+5923249180,data analyst,Data Analyst,Appitsimple infotek Pvt. Ltd.,India,100000.0,300000.0,2026-10-11 16:52:14+00:00,India,200000.0,False,False,True,False,False,False,False,False,False,False,False
+2635526340,data analyst,Data Analyst,Amazon,"Bangalore, Karnataka",0.0,800000.0,2021-11-12 04:18:09+00:00,Bangalore,400000.0,False,False,False,False,False,False,False,False,False,False,False
+5211779279,data analyst,Data Analyst,Wissen Technology,"Mumbai, Maharashtra",,,2025-05-23 06:51:59+00:00,Mumbai,,False,False,False,False,False,False,False,False,False,False,False
+5574398026,data analyst,Data Analyst,Topcoder,"Noida, Ghaziabad",,,2026-01-09 00:41:11+00:00,Noida,,False,False,False,False,False,False,False,False,False,False,False
+2853928118,data analyst,Data Analyst,Extramarks,"Noida, Ghaziabad",0.0,1000000.0,2022-01-30 04:34:28+00:00,Noida,500000.0,True,True,True,False,False,False,False,False,False,True,False
+5600377478,data analyst,Data Analyst,Arcana Analytics,India,,,2026-01-26 00:36:10+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5727163751,data analyst,Data Analyst,MM Staffing & Career Consultants,"Mumbai, Maharashtra",100000.0,600000.0,2026-05-13 02:06:29+00:00,Mumbai,350000.0,False,True,False,True,True,False,False,False,False,False,False
+5879561813,data analyst,Data Analyst,Nineleaps,"Bangalore, Karnataka",,,2026-09-11 16:16:13+00:00,Bangalore,,False,False,True,False,False,False,False,False,False,False,False
+5938160276,data analyst,Data Analyst,Konrad,"Gurgaon, Haryana",75000.0,100000.0,2026-10-22 21:35:13+00:00,Gurgaon,87500.0,False,False,False,False,False,False,False,False,False,False,False
+5916888095,data analyst,Data Analyst,ICAD school of Learning,"Nagpur, Maharashtra",500000.0,800000.0,2026-10-07 16:41:42+00:00,Nagpur,650000.0,False,False,False,False,False,False,False,False,False,False,False
+5522126592,data analyst,Data Analyst,Technogen,"Bangalore, Karnataka",,,2025-12-01 22:55:55+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+5917371544,data analyst,Data Analyst,Comscore,India,,,2026-10-07 22:03:07+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5918525693,data analyst,Data Analyst,Comscore,"Pune, Maharashtra",,,2026-10-08 11:17:44+00:00,Pune,,False,False,False,False,False,False,False,False,False,False,False
+5925682379,data analyst,Data Analyst,Clinton Health Access Initiative,"Bhopal, Madhya Pradesh",300000.0,400000.0,2026-10-13 17:03:32+00:00,Bhopal,350000.0,False,False,False,False,False,False,False,False,False,False,False
+5728267279,data analyst,Data Analyst,Mantras2Success,"Ahmedabad, Gujarat",500000.0,700000.0,2026-05-14 02:05:21+00:00,Ahmedabad,600000.0,False,False,True,False,False,False,False,False,False,False,False
+5995398752,data analyst,Data Analyst,DBTECH,"Delhi, India",,,2026-12-09 09:40:50+00:00,Delhi,,False,False,False,False,False,False,False,False,False,False,False
+5996245948,data analyst,Data Analyst,OSTTRA,India,,,2026-12-09 22:08:49+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5980911291,data analyst,Data Analyst,Diversey,"Hyderabad, Telangana",,,2026-11-27 22:25:14+00:00,Hyderabad,,False,False,False,False,False,False,False,False,False,False,False
+4158049546,data analyst,Data Analyst,DAZN,"Hyderabad, Telangana",,,2023-06-18 16:46:34+00:00,Hyderabad,,False,False,False,False,False,False,False,False,False,False,False
+5980342240,data analyst,Data Analyst,Axis My India Limited,"Nagardas Road, Mumbai",,,2026-11-27 10:25:23+00:00,Nagardas Road,,False,False,False,False,False,False,False,False,False,False,False
+5995668660,data analyst,Data Analyst,S&P Global,"Bangalore, Karnataka",,,2026-12-09 12:46:36+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+4801558701,data analyst,Data Analyst,Immunogen Pharmaceutical,"Bangalore, Karnataka",,,2024-07-31 03:15:22+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+5935580888,data analyst,Data Analyst,GE Vernova,"Bangalore, Karnataka",,,2026-10-20 22:06:33+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+5977346176,data analyst,Data Analyst,Chevron,"Bangalore, Karnataka",,,2026-11-24 22:42:46+00:00,Bangalore,,False,False,True,False,False,False,False,False,False,False,False
+5891404249,data analyst,Data Analyst,GE Vernova,"Bangalore, Karnataka",,,2026-09-20 11:11:31+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+5982300432,data analyst,Data Analyst,IBM,"Bangalore, Karnataka",,,2026-11-29 09:41:51+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+2830210357,data analyst,Data Analyst,Amagi Media Labs,"Bangalore, Karnataka",1000000.0,2000000.0,2022-01-21 04:29:35+00:00,Bangalore,1500000.0,False,False,False,False,False,False,False,False,False,False,False
+5978010552,data analyst,Data Analyst,Chevron Corporation,"Bangalore, Karnataka",,,2026-11-25 12:37:20+00:00,Bangalore,,False,False,True,False,False,False,False,False,False,False,False
+5963066900,data analyst,Data Analyst,CertifyOS,"Bangalore, Karnataka",,,2026-11-12 18:12:38+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+5982438950,data analyst,Data Analyst,IBM,"Bangalore, Karnataka",,,2026-11-29 12:43:51+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+5967007624,data analyst,Data Analyst,TVH,India,,,2026-11-15 22:19:15+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+2830210287,data analyst,Data Analyst,Amagi Media Labs,"Bangalore, Karnataka",1000000.0,1400000.0,2022-01-21 04:29:34+00:00,Bangalore,1200000.0,True,True,False,False,False,False,False,False,False,False,False
+5989815061,data analyst,Data Analyst,GSK,"Gurgaon, Haryana",,,2026-12-04 22:33:32+00:00,Gurgaon,,False,False,False,False,False,False,False,False,False,False,False
+5984504954,data analyst,Data Analyst,WPP,"Mumbai, Maharashtra",,,2026-12-01 17:05:15+00:00,Mumbai,,False,False,False,False,False,False,False,False,False,False,False
+5916869103,data analyst,Data Analyst,Hudson Data,India,900000.0,1200000.0,2026-10-07 16:37:37+00:00,India,1050000.0,False,False,False,False,False,False,False,False,False,False,False
+5982722489,data analyst,Data Analyst,GE Vernova,"Chennai, Tamil Nadu",,,2026-11-29 22:20:09+00:00,Chennai,,False,False,False,False,False,False,True,False,False,False,False
+5964774530,data analyst,Data Analyst,Fam,"Bangalore, Karnataka",,,2026-11-13 22:20:16+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+5986465881,data analyst,Data Analyst,Mykaarma,"Noida, Ghaziabad",,,2026-12-02 22:10:32+00:00,Noida,,False,False,False,False,False,False,False,False,False,False,False
+5982438516,data analyst,Data Analyst,GE Vernova,"Chennai, Tamil Nadu",,,2026-11-29 12:43:25+00:00,Chennai,,False,False,False,False,False,False,True,False,False,False,False
+5986473827,data analyst,Data Analyst,BP,India,,,2026-12-02 22:17:19+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5996916138,data analyst,Data Analyst,Artech Infosystems Private Limited,India,,,2026-12-10 09:53:13+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+1186076365,data analyst,Data Analyst,The Smart Cube,"Noida, Ghaziabad",200000.0,500000.0,2019-06-20 23:29:15+00:00,Noida,350000.0,False,False,False,False,False,False,False,False,False,False,False
+5732584180,data analyst,Data Analyst,Acura Solution,India,,,2026-05-18 02:08:37+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+2953661450,data analyst,Data Analyst,Falcon Autotech,"Noida, Ghaziabad",400000.0,700000.0,2022-03-08 05:06:27+00:00,Noida,550000.0,False,True,True,True,True,False,False,False,False,False,False
+2177266370,data analyst,Data Analyst,Marktine,"Bangalore, Karnataka",0.0,1500000.0,2021-05-11 13:01:41+00:00,Bangalore,750000.0,False,False,True,True,True,False,False,False,False,False,False
+5607196899,data analyst,Data Analyst,QAgile Services,India,300000.0,500000.0,2026-01-31 11:30:48+00:00,India,400000.0,False,True,False,True,False,False,False,False,False,False,False
+5520630121,data analyst,Data Analyst,Jobdost,"Mangalore, Dakshin Kannada",800000.0,1000000.0,2025-12-01 04:52:26+00:00,Mangalore,900000.0,False,True,False,False,False,False,False,False,False,False,False
+4801598617,data analyst,Data Analyst,Intercept Pharmaceuticals,"Bangalore, Karnataka",,,2024-07-31 03:18:00+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+3679469504,data analyst,Data Analyst,Indium Software,"Bangalore, Karnataka",100000.0,1500000.0,2022-11-11 06:35:47+00:00,Bangalore,800000.0,True,True,False,False,False,False,False,False,False,True,False
+4344577959,data analyst,Data Analyst,Jobdost,"Delhi, India",100000.0,600000.0,2023-10-02 13:22:26+00:00,Delhi,350000.0,False,False,False,False,False,False,False,False,False,False,False
+4547502405,data analyst,Data analyst,Cadila Zydus healthcare pvt ltd,India,700000.0,1000000.0,2024-01-28 15:26:17+00:00,India,850000.0,False,False,False,False,False,False,False,False,False,False,False
+2398472037,data analyst,Data Analyst,Azent Overseas,"Mumbai, Maharashtra",0.0,700000.0,2021-08-21 21:23:03+00:00,Mumbai,350000.0,False,False,True,False,False,False,False,False,False,False,False
+2346068207,data analyst,Data Analyst,Impact Guru,"Mumbai, Maharashtra",300000.0,900000.0,2021-07-28 21:11:50+00:00,Mumbai,600000.0,False,False,True,False,False,False,False,False,False,False,False
+3025811339,data analyst,Data Analyst,Srijan Technologies,India,0.0,1200000.0,2022-04-05 05:16:09+00:00,India,600000.0,False,False,False,False,False,False,False,False,False,False,False
+2631733820,data analyst,Data Analyst,MedCords,"Kota, Rajasthan",0.0,250000.0,2021-11-11 04:22:56+00:00,Kota,125000.0,True,False,True,False,False,False,False,False,False,False,False
+1171507526,data analyst,Data Analyst,Ingrainhub,"Bangalore, Karnataka",300000.0,1200000.0,2019-06-05 21:12:09+00:00,Bangalore,750000.0,True,True,True,False,False,False,False,False,False,False,False
+1155089882,data analyst,Data Analyst,TechNex Technologies Private Limited,"Pune, Maharashtra",,,2019-05-17 21:02:48+00:00,Pune,,False,False,False,False,False,False,False,False,False,False,False
+1186010488,data analyst,Data Analyst,Dotball Interactive Private Limited,"Bangalore, Karnataka",300000.0,600000.0,2019-06-20 21:36:33+00:00,Bangalore,450000.0,True,True,True,False,False,False,False,False,False,False,False
+2577819167,data analyst,Data Analyst,zyoin,"Bangalore, Karnataka",500000.0,2100000.0,2021-10-26 04:51:56+00:00,Bangalore,1300000.0,False,True,False,False,False,False,False,False,False,False,False
+2653476396,data analyst,Data Analyst,CIEL HR Services,"Bangalore, Karnataka",0.0,1500000.0,2021-11-18 04:24:02+00:00,Bangalore,750000.0,False,True,True,False,False,False,False,False,False,False,False
+3801594068,data analyst,Data Analyst,Talent500 by ANSR,"Bangalore, Karnataka",1000000.0,3000000.0,2022-12-26 06:16:30+00:00,Bangalore,2000000.0,False,False,False,False,False,False,False,False,False,False,False
+3189580389,data analyst,Data Analyst,Beauto Systems Private Limited,India,100000.0,500000.0,2022-06-02 06:13:33+00:00,India,300000.0,True,True,True,False,False,False,False,True,False,False,False
+2821621318,data analyst,Data Analyst,Humanitus Learning Science and Consultancy Pvt Limited,India,500000.0,700000.0,2022-01-18 04:28:04+00:00,India,600000.0,False,False,False,False,False,False,False,False,False,False,False
+1171509599,data analyst,Data Analyst,Rocket Kommerce,"Bangalore, Karnataka",500000.0,800000.0,2019-06-05 21:12:28+00:00,Bangalore,650000.0,False,False,False,False,False,False,False,False,False,False,False
+5604419908,data analyst,Data Analyst,Talent Pro,"Mumbai, Maharashtra",800000.0,1200000.0,2026-01-29 11:29:14+00:00,Mumbai,1000000.0,False,True,True,False,False,False,False,False,False,False,False
+4874338703,data analyst,Data Analyst,Pluginlive,"Mumbai, Maharashtra",1000000.0,2000000.0,2024-09-24 11:44:30+00:00,Mumbai,1500000.0,False,False,False,False,False,False,False,False,False,False,False
+4411060128,data analyst,Data Analyst,Stanza Living,India,600000.0,900000.0,2023-11-03 14:48:03+00:00,India,750000.0,False,False,False,False,False,False,False,False,False,False,False
+5211779275,data analyst,Data Analyst,Wissen Technology,"Mumbai, Maharashtra",,,2025-05-23 06:51:59+00:00,Mumbai,,True,True,False,True,True,False,False,False,False,False,False
+5531896486,data analyst,Data Analyst,Peak Hire Solutions,"Bangalore, Karnataka",800000.0,1100000.0,2025-12-07 05:40:05+00:00,Bangalore,950000.0,False,True,True,False,False,False,False,False,False,False,False
+5314053973,data analyst,Data Analyst,Fisdom,"Bangalore, Karnataka",100000.0,100000.0,2025-07-21 05:27:56+00:00,Bangalore,100000.0,False,False,False,False,False,False,False,False,False,False,False
+5294954886,data analyst,Data Analyst,Multi Recruit,"Bangalore, Karnataka",650000.0,850000.0,2025-07-10 05:24:09+00:00,Bangalore,750000.0,False,True,True,False,False,False,False,False,False,False,False
+4282822424,data analyst,Data Analyst,Recro,"Bangalore, Karnataka",,,2023-08-29 13:12:02+00:00,Bangalore,,True,True,False,False,False,False,False,False,False,False,False
+5822435697,data analyst,Data Analyst,EXL,India,,,2026-07-31 20:54:40+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5778444152,data analyst,Data Analyst,Tribute Technology,"Hussainialam, Hyderabad",,,2026-06-27 07:29:56+00:00,Hussainialam,,False,False,False,False,False,False,False,False,False,False,False
+5903797679,data analyst,Data Analyst,Tap Invest,"Bangalore, Karnataka",300000.0,500000.0,2026-09-30 16:21:55+00:00,Bangalore,400000.0,False,False,False,False,False,False,False,False,False,False,False
+5916925170,data analyst,Data Analyst,Ayoconnect Technology,India,400000.0,1000000.0,2026-10-07 16:52:50+00:00,India,700000.0,False,False,False,False,False,False,False,False,False,False,False
+5916892605,data analyst,Data Analyst,Grubbrr systems Pvt Ltd,"Ahmedabad, Gujarat",300000.0,900000.0,2026-10-07 16:42:14+00:00,Ahmedabad,600000.0,False,False,False,False,False,False,False,False,False,False,False
+5918845492,data analyst,Data Analyst,Vector Labs Tech,India,1200000.0,2100000.0,2026-10-08 16:41:13+00:00,India,1650000.0,False,False,False,False,False,False,False,False,False,False,False
+5923278192,data analyst,Data Analyst,PayU,"Gurgaon, Haryana",700000.0,1500000.0,2026-10-11 17:40:42+00:00,Gurgaon,1100000.0,False,False,False,False,False,False,False,False,False,False,False
+5925676148,data analyst,Data Analyst,Millions Advisory,"Pune, Maharashtra",500000.0,1700000.0,2026-10-13 16:59:38+00:00,Pune,1100000.0,True,True,False,False,False,False,False,True,False,False,False
+5925676275,data analyst,Data Analyst,Yulu Bikes,"Bangalore, Karnataka",700000.0,1200000.0,2026-10-13 16:59:51+00:00,Bangalore,950000.0,True,True,False,False,False,False,False,False,True,False,False
+5780531648,data analyst,Data Analyst,Tribute Technology,"Hyderabad, Telangana",,,2026-06-29 02:40:35+00:00,Hyderabad,,False,False,False,False,False,False,False,False,False,False,False
+4686702979,python developer,Python Developer,,"Warangal, Telangana",,,2024-05-10 07:38:36+00:00,Warangal,,True,False,False,False,False,False,False,False,False,False,False
+5972097783,python developer,Python Developer,Theomnihire,"Nungambakkam, Chennai",,,2026-11-20 02:42:57+00:00,Nungambakkam,,True,False,False,False,False,False,False,False,False,False,False
+4686707565,python developer,Python Developer,,"Hyderabad, Telangana",,,2024-05-10 07:39:10+00:00,Hyderabad,,True,False,False,False,False,False,True,False,False,False,False
+5947460424,python developer,Python Developer,Heads Up For Tails,India,1000000.0,1300000.0,2026-10-31 07:52:09+00:00,India,1150000.0,True,False,False,False,False,False,False,False,False,False,False
+5988436833,python developer,Python Developer,Trigent Software Private Limited,India,2000000.0,2000000.0,2026-12-04 00:27:58+00:00,India,2000000.0,True,True,False,False,False,False,False,True,False,False,False
+5929772271,python developer,Python Developer,SL Business Solutions,India,1500000.0,2000000.0,2026-10-16 07:37:17+00:00,India,1750000.0,True,False,False,False,False,False,False,False,False,False,False
+5994907359,python developer,Python Developer,Acme Services Private Limited,"Yerwada, Pune",1900000.0,2100000.0,2026-12-09 00:29:12+00:00,Yerwada,2000000.0,True,False,False,False,False,False,False,False,False,False,False
+5988436788,python developer,Python Developer,Acme Services Private Limited,"Bazargate, Mumbai",900000.0,1000000.0,2026-12-04 00:27:52+00:00,Bazargate,950000.0,True,False,False,False,False,False,False,False,False,False,False
+5955047273,python developer,Python Developer / Sr. Python Developer,CES Usa Inc,"Hyderabad, Telangana",,,2026-11-06 08:58:14+00:00,Hyderabad,,True,True,False,False,False,False,False,False,False,False,False
+5996027028,python developer,Python Developer,SDS softwares,India,200000.0,300000.0,2026-12-09 18:48:51+00:00,India,250000.0,True,False,False,False,False,False,False,False,False,False,False
+5971629939,python developer,Python Developer,Vitric Business Solutions,"Pune, Maharashtra",500000.0,2500000.0,2026-11-19 18:40:35+00:00,Pune,1500000.0,True,False,False,False,False,False,False,False,False,False,False
+5710913309,python developer,Python Developer,Deqode,"Mumbai, Maharashtra",500000.0,1000000.0,2026-04-26 11:55:03+00:00,Mumbai,750000.0,True,True,False,False,False,False,False,False,False,False,False
+4829260179,python developer,Python Developer,Pluginlive,"Mumbai, Maharashtra",800000.0,1200000.0,2024-08-17 11:14:20+00:00,Mumbai,1000000.0,True,False,False,False,False,False,False,False,False,False,False
+2304189093,python developer,Python Developer,Xpertiks,"Chandigarh, India",0.0,1000000.0,2021-07-07 21:26:19+00:00,Chandigarh,500000.0,True,False,False,False,False,False,True,True,False,False,False
+4516909521,python developer,Python Developer,Algorithma Digitech Pvt Ltd,"Kochi, Ernakulam",300000.0,700000.0,2024-01-09 15:10:37+00:00,Kochi,500000.0,True,False,False,False,False,False,False,False,False,False,False
+5967989844,python developer,python developer,Strategic Minds Business Services,"Bangalore, Karnataka",,,2026-11-16 22:27:58+00:00,Bangalore,,True,False,True,False,False,False,False,False,False,False,False
+3879239382,python developer,Python Developer,Bluetick Softech Private Limited,India,300000.0,600000.0,2023-01-27 06:24:22+00:00,India,450000.0,True,False,False,False,False,False,False,False,False,False,False
+5949126780,python developer,Python Developer,VY SYSTEMS PRIVATE LIMITED,"Bangalore, Karnataka",500000.0,2500000.0,2026-11-01 17:24:12+00:00,Bangalore,1500000.0,True,True,False,False,False,False,False,False,False,False,False
+1593881823,python developer,Python Developer,GrowthFalcons,"Bangalore, Karnataka",0.0,600000.0,2020-07-04 21:58:31+00:00,Bangalore,300000.0,True,False,False,False,False,False,False,False,False,False,False
+5991325821,python developer,Python Developer,CSC,"Bangalore, Karnataka",,,2026-12-05 22:16:27+00:00,Bangalore,,True,False,False,False,False,False,False,False,False,False,False
+5447797221,python developer,Python Developer,Deqode,"Indore, Madhya Pradesh",400000.0,1000000.0,2025-10-15 06:42:59+00:00,Indore,700000.0,True,True,False,False,False,False,False,False,False,False,False
+1171508030,python developer,Python Developer,Sagacious Programming & Development Pvt Ltd,"Bangalore, Karnataka",500000.0,1200000.0,2019-06-05 21:12:13+00:00,Bangalore,850000.0,True,True,False,False,False,True,False,False,False,False,False
+5349949332,python developer,Python developer,Deqode,"Mumbai, Maharashtra",400000.0,1000000.0,2025-08-13 05:42:27+00:00,Mumbai,700000.0,True,True,False,False,False,False,False,False,False,False,False
+3300501295,python developer,Python Developer,MNR Solutions,"Pune, Maharashtra",300000.0,1200000.0,2022-07-08 06:38:49+00:00,Pune,750000.0,True,False,False,False,False,False,False,False,False,False,False
+5918823926,python developer,Python developer,Appiness Interactive,"Hyderabad, Telangana",50000.0,700000.0,2026-10-08 16:36:49+00:00,Hyderabad,375000.0,True,False,False,False,False,False,False,False,False,False,False
+2635526345,python developer,Python Developer,Navtech,"Hyderabad, Telangana",0.0,800000.0,2021-11-12 04:18:09+00:00,Hyderabad,400000.0,True,False,False,False,False,False,False,False,False,False,False
+4686703702,python developer,Python Developer,,"Noida, Ghaziabad",,,2024-05-10 07:38:41+00:00,Noida,,True,False,False,False,False,False,False,False,False,False,False
+5983333562,python developer,Python Developer,HireFlexperts,India,,,2026-11-30 18:17:20+00:00,India,,True,True,False,False,False,False,False,False,False,False,False
+5975059785,python developer,python developer,VY SYSTEMS PRIVATE LIMITED,"Bangalore, Karnataka",1800000.0,2900000.0,2026-11-22 18:41:44+00:00,Bangalore,2350000.0,True,False,False,False,False,False,False,False,False,False,False
+5369756082,python developer,Python Developer,TIGI HR Solution Pvt. Ltd.,"Hyderabad, Telangana",1000000.0,1200000.0,2025-08-27 05:48:44+00:00,Hyderabad,1100000.0,True,False,True,False,False,False,False,False,False,False,False
+5371149177,python developer,Python Developer,TIGI HR Solution Pvt. Ltd.,"Hyderabad, Telangana",1000000.0,1500000.0,2025-08-28 05:48:51+00:00,Hyderabad,1250000.0,True,False,True,False,False,False,False,False,False,False,False
+5143619315,python developer,Python Developer,SparrowHost,"Dhanbad, Jharkhand",150000.0,300000.0,2025-04-14 04:39:53+00:00,Dhanbad,225000.0,True,False,False,False,False,False,True,False,False,False,False
+4821763798,python developer,Python Developer,Epsum Labs Pvt Ltd,"Bhubaneswar, Khordha",400000.0,600000.0,2024-08-12 10:59:53+00:00,Bhubaneswar,500000.0,True,False,False,False,False,False,False,False,False,False,False
+5598463954,python developer,python developer,Risosu Consulting LLP,"Mumbai, Maharashtra",300000.0,500000.0,2026-01-24 11:20:47+00:00,Mumbai,400000.0,True,False,False,False,False,False,False,False,False,False,False
+5729734590,python developer,Python Developer,Topcoder,"Noida, Ghaziabad",,,2026-05-15 02:23:08+00:00,Noida,,True,False,False,False,False,False,False,False,False,False,False
+5530395854,python developer,Python Developer,Suventure Services Private Limited,"Bangalore, Karnataka",1000000.0,1500000.0,2025-12-06 05:34:53+00:00,Bangalore,1250000.0,True,False,False,False,False,False,False,False,False,False,False
+4686704189,python developer,Python Developer,,"Delhi, India",,,2024-05-10 07:38:46+00:00,Delhi,,True,False,False,False,False,False,False,False,False,False,False
+5374613577,python developer,Python Developer,NeoGenCode Technologies Pvt Ltd,India,600000.0,900000.0,2025-08-30 05:53:51+00:00,India,750000.0,True,False,False,False,False,False,False,False,False,False,False
+4797235763,python developer,Python Developer,Thirdpresence,"Hyderabad, Telangana",800000.0,1200000.0,2024-07-27 10:51:50+00:00,Hyderabad,1000000.0,True,False,False,False,False,False,False,False,False,False,False
+5898172998,python developer,Python Developer,infomaticscorp,"Bangalore, Karnataka",100000.0,1200000.0,2026-09-25 16:15:38+00:00,Bangalore,650000.0,True,True,False,False,False,False,False,False,False,False,False
+4563406351,python developer,Python Developer,Drivex Mobility Pvt Ltd,"Bangalore, Karnataka",,,2024-02-09 15:47:21+00:00,Bangalore,,True,False,False,False,False,False,False,False,False,False,False
+5923221421,python developer,Python Developer,Seneca Global IT Services Pvt Ltd,"Hyderabad, Telangana",400000.0,800000.0,2026-10-11 16:46:59+00:00,Hyderabad,600000.0,True,True,False,False,False,False,False,False,False,False,False
+2764126278,python developer,Python developer,CyborgIntell,"Bangalore, Karnataka",1200000.0,1800000.0,2021-12-24 04:21:12+00:00,Bangalore,1500000.0,True,False,False,False,False,False,False,False,False,False,False
+5945175397,python developer,Python Developer,Artech Infosystems Private Limited,"Pune, Maharashtra",,,2026-10-29 08:17:59+00:00,Pune,,True,True,False,False,False,False,False,False,True,False,False
+5963445633,python developer,Python Developer,Scry,"Gurgaon, Haryana",,,2026-11-12 22:10:11+00:00,Gurgaon,,True,False,False,False,False,False,True,False,False,False,False
+5967962084,python developer,Python Developer,Tussle Digital,"Gurgaon, Haryana",480000.0,500000.0,2026-11-16 22:04:38+00:00,Gurgaon,490000.0,True,False,False,False,False,False,False,False,False,False,False
+3592404535,python developer,Python Developer,HyreSpree,"Bangalore, Karnataka",600000.0,1800000.0,2022-10-16 05:44:16+00:00,Bangalore,1200000.0,True,False,False,False,False,False,False,False,False,False,False
+5677793305,python developer,Python Developer,True Tech Professionals,India,1500000.0,2800000.0,2026-03-25 11:35:25+00:00,India,2150000.0,True,False,False,False,False,False,True,False,False,False,False
+1171507028,python developer,Python Developer,Thrymr Software,"Hyderabad, Telangana",100000.0,200000.0,2019-06-05 21:12:04+00:00,Hyderabad,150000.0,True,False,False,False,False,False,False,False,False,False,True
+1155089838,python developer,Python Developer,Meetuniversity,"Noida, Ghaziabad",500000.0,600000.0,2019-05-17 21:02:47+00:00,Noida,550000.0,True,False,False,False,False,False,False,False,False,False,False
+2042125725,python developer,Python Developer,ZipGrid - MyAashiana Management Services,"Mumbai, Maharashtra",500000.0,1000000.0,2021-03-10 04:39:37+00:00,Mumbai,750000.0,True,True,False,False,False,False,False,False,False,False,False
+3069561918,python developer,Python Developer,Volibits,"Pune, Maharashtra",500000.0,1500000.0,2022-04-22 05:36:34+00:00,Pune,1000000.0,True,False,False,False,False,False,False,False,False,False,False
+5664889825,python developer,Python Developer,SPGConsulting,"Bangalore, Karnataka",400000.0,1500000.0,2026-03-14 11:34:02+00:00,Bangalore,950000.0,True,False,False,False,False,False,False,False,False,False,False
+5263366617,python developer,Python Developer,VyTCDC,"Chennai, Tamil Nadu",350000.0,3700000.0,2025-06-23 05:07:50+00:00,Chennai,2025000.0,True,False,False,False,False,False,True,False,False,False,False
+5266516606,python developer,Python developer,Wissen Technology,"Pune, Maharashtra",1400000.0,2600000.0,2025-06-25 07:05:47+00:00,Pune,2000000.0,True,True,False,False,False,False,False,False,False,False,False
+5948509366,python developer,Python Developer,Artech Infosystems Private Limited,"Pune, Maharashtra",,,2026-11-01 08:03:41+00:00,Pune,,True,False,False,False,False,False,False,False,False,False,False
+4686700414,python developer,Python Developer,,"Noida, Ghaziabad",,,2024-05-10 07:38:18+00:00,Noida,,True,False,False,False,False,False,False,False,False,False,False
+3532568531,python developer,Python developer,Sollys Consulting and Solutions Pvt Ltd,"Bangalore, Karnataka",200000.0,300000.0,2022-09-29 06:59:12+00:00,Bangalore,250000.0,True,True,False,False,False,False,False,False,False,False,False
+5922054646,python developer,Python Developer,ProDT Consulting Sevices pvt LTD,"Pune, Maharashtra",180000.0,450000.0,2026-10-10 16:41:58+00:00,Pune,315000.0,True,False,False,False,False,False,False,False,False,False,False
+5923258970,python developer,Python Developer,Financial Hospital,"Mumbai, Maharashtra",0.0,600000.0,2026-10-11 16:59:29+00:00,Mumbai,300000.0,True,False,False,False,False,False,False,False,False,False,False
+3529447948,python developer,Python Developer,Deltacubes,India,1000000.0,1500000.0,2022-09-28 06:58:24+00:00,India,1250000.0,True,False,False,False,False,False,False,True,False,False,False
+5737956125,python developer,Python Developer,MM Staffing & Career Consultants,India,600000.0,600000.0,2026-05-23 02:09:25+00:00,India,600000.0,True,False,False,False,False,False,False,False,False,False,False
+4775723379,python developer,Python Developer,beyondscale,"Hyderabad, Telangana",400000.0,1200000.0,2024-07-12 10:40:58+00:00,Hyderabad,800000.0,True,False,False,False,False,False,False,False,False,False,False
+5727276063,python developer,Python Developer,Career Creed HR Services,"Delhi, India",400000.0,700000.0,2026-05-13 02:17:54+00:00,Delhi,550000.0,True,False,False,False,False,False,False,False,False,False,False
+5590185213,python developer,Python Developer,AryuPay Technologies,"Bangalore, Karnataka",400000.0,900000.0,2026-01-18 11:20:54+00:00,Bangalore,650000.0,True,False,False,False,False,False,False,False,False,False,False
+5677793845,python developer,Python Developer,All time design,"Chennai, Tamil Nadu",300000.0,500000.0,2026-03-25 11:36:07+00:00,Chennai,400000.0,True,False,False,False,False,False,False,False,False,False,False
+5329695016,python developer,Python developer,People Tree,India,,,2025-07-31 16:58:37+00:00,India,,True,False,False,False,False,False,False,False,False,False,False
+5974085285,python developer,python developer,VY SYSTEMS PRIVATE LIMITED,"Bangalore, Karnataka",300000.0,2000000.0,2026-11-21 18:41:33+00:00,Bangalore,1150000.0,True,False,False,False,False,False,False,False,False,False,False
+3048034896,python developer,Python Developer,BridgeFix Technology,"Indore, Madhya Pradesh",450000.0,700000.0,2022-04-13 05:20:06+00:00,Indore,575000.0,True,False,False,False,False,False,False,False,False,False,False
+5211779169,python developer,Python Developer,Wissen Technology,"Mumbai, Maharashtra",,,2025-05-23 06:51:57+00:00,Mumbai,,True,False,False,False,False,True,False,False,False,False,False
+5489862156,python developer,Python Developer,All time design,"Chennai, Tamil Nadu",200000.0,400000.0,2025-11-11 02:24:18+00:00,Chennai,300000.0,True,False,False,False,False,False,False,False,False,False,False
+4264108430,python developer,Python DEveloper,crewscalecom,India,1000000.0,1500000.0,2023-08-17 13:30:10+00:00,India,1250000.0,True,False,False,False,False,False,False,False,False,False,False
+5975059866,python developer,Python Developer,VY SYSTEMS PRIVATE LIMITED,"Bangalore, Karnataka",1000000.0,2500000.0,2026-11-22 18:41:45+00:00,Bangalore,1750000.0,True,False,False,False,False,False,False,False,False,False,False
+4089643514,python developer,Python Developer,Algorithma Digitech Pvt Ltd,India,100000.0,150000.0,2023-05-09 15:53:08+00:00,India,125000.0,True,False,False,False,False,False,False,False,False,False,False
+1605742025,python developer,Python Developer,Bio Urja,"Indore, Madhya Pradesh",400000.0,1000000.0,2020-07-16 23:06:36+00:00,Indore,700000.0,True,False,False,False,False,False,False,False,True,False,False
+4595317345,python developer,Python Developer,P99soft,"Bangalore, Karnataka",1000000.0,1500000.0,2024-03-06 15:27:53+00:00,Bangalore,1250000.0,True,False,True,False,False,False,False,False,True,False,False
+5503838296,python developer,Python Developer,Mindcom,"Bangalore, Karnataka",,,2025-11-20 00:58:31+00:00,Bangalore,,True,True,False,False,False,False,False,False,False,False,False
+4344577340,python developer,Python Developer,Jobdost,"Mumbai, Maharashtra",200000.0,500000.0,2023-10-02 13:22:23+00:00,Mumbai,350000.0,True,False,False,False,False,False,True,False,True,False,False
+2809243583,python developer,Python Developer,Myna Solutions,"Hyderabad, Telangana",1000000.0,1600000.0,2022-01-13 04:26:33+00:00,Hyderabad,1300000.0,True,False,False,False,False,False,False,False,False,False,False
+5213471844,python developer,Python Developer,HaystackAnalytics,"Navi Mumbai, Maharashtra",300000.0,800000.0,2025-05-24 06:52:16+00:00,Navi Mumbai,550000.0,True,False,False,False,False,False,False,False,False,False,False
+4267565249,python developer,Python Developer,codersbrain,"Bangalore, Karnataka",100000.0,700000.0,2023-08-19 13:36:09+00:00,Bangalore,400000.0,True,True,False,False,False,False,False,False,False,False,False
+5858378342,python developer,Python Developer,iCapital,India,,,2026-08-27 20:58:48+00:00,India,,True,False,False,False,False,False,False,False,False,False,False
+4422497555,python developer,Python Developer,NeoSoft Technologies ,"Mumbai, Maharashtra",600000.0,1200000.0,2023-11-09 14:49:11+00:00,Mumbai,900000.0,True,True,False,False,False,False,False,True,False,False,False
+5918822309,python developer,Python Developer,LKG Infosolutions Private Limited,"Jaipur, Rajasthan",300000.0,600000.0,2026-10-08 16:36:25+00:00,Jaipur,450000.0,True,True,False,False,False,False,False,False,False,False,False
+5825579750,python developer,Python Developer,VY SYSTEMS PRIVATE LIMITED,"Hyderabad, Telangana",400000.0,1800000.0,2026-08-02 15:58:12+00:00,Hyderabad,1100000.0,True,True,False,False,False,False,False,False,False,False,False
+2529047516,python developer,Python Developer,NetElixir,"Hyderabad, Telangana",0.0,1200000.0,2021-10-09 04:52:55+00:00,Hyderabad,600000.0,True,False,False,False,False,False,False,False,False,False,False
+5889545693,python developer,Python Developer,ellow,"Ernakulam, Kerala",,,2026-09-18 21:47:16+00:00,Ernakulam,,True,False,False,False,False,False,False,False,False,False,False
+3812502541,python developer,Python Developer,SOT-Science of talent Acquisition consulting services Pvt Ltd,"Chennai, Tamil Nadu",1000000.0,2500000.0,2023-01-01 06:13:49+00:00,Chennai,1750000.0,True,True,False,False,False,False,False,True,True,False,False
+5211779257,python developer,Python Developer,Wissen Technology,"Bangalore, Karnataka",,,2025-05-23 06:51:59+00:00,Bangalore,,True,False,False,False,False,False,False,False,False,False,False
+4093649579,python developer,Python Developer,Gigmos Solutions Pvt Ltd,India,400000.0,1000000.0,2023-05-11 16:27:40+00:00,India,700000.0,True,False,False,False,False,False,False,False,False,False,False
+5975059800,python developer,Python Developer,VY SYSTEMS PRIVATE LIMITED,"Bangalore, Karnataka",150000.0,2500000.0,2026-11-22 18:41:44+00:00,Bangalore,1325000.0,True,False,False,False,False,False,False,False,False,False,False
+5955217865,python developer,python developer,gohire,"Chandigarh, India",600000.0,1200000.0,2026-11-06 09:42:30+00:00,Chandigarh,900000.0,True,False,False,False,False,False,False,False,False,False,False
+5996270194,python developer,Python Developer,Zensar Technologies,India,,,2026-12-09 22:31:24+00:00,India,,True,False,False,False,False,False,False,False,False,False,False
+5989549533,python developer,Python Developer,CSC,"Mumbai, Maharashtra",,,2026-12-04 18:18:33+00:00,Mumbai,,True,False,False,False,False,False,False,False,False,False,False
+2430478509,python developer,Python Developer,Vmultiply solutions,"Noida, Ghaziabad",600000.0,1500000.0,2021-09-04 02:55:14+00:00,Noida,1050000.0,True,False,False,False,False,False,False,False,False,False,False
+4224222418,python developer,Python Developer,Value Innovation Labs,"Mumbai, Maharashtra",1500000.0,2100000.0,2023-07-26 13:37:50+00:00,Mumbai,1800000.0,True,False,False,False,False,False,False,True,False,False,False
+4219943779,python developer,Python developer,cirruslabs,"Hyderabad, Telangana",800000.0,1600000.0,2023-07-23 13:26:58+00:00,Hyderabad,1200000.0,True,False,False,False,False,False,False,True,False,False,False
+5391702481,python developer,Python Developer,NeoGenCode Technologies Pvt Ltd,"Hyderabad, Telangana",2000000.0,3000000.0,2025-09-10 05:58:49+00:00,Hyderabad,2500000.0,True,False,False,False,False,False,False,False,False,False,False
+5918844584,python developer,Python developer,Employee Hub,"Hyderabad, Telangana",2200000.0,2600000.0,2026-10-08 16:40:50+00:00,Hyderabad,2400000.0,True,False,False,False,False,False,False,False,False,False,False
+2686604234,python developer,Python Developer,People Konnect,"Mumbai, Maharashtra",0.0,1500000.0,2021-11-28 01:55:32+00:00,Mumbai,750000.0,True,False,False,False,False,False,False,True,False,False,False
+3262155098,python developer,Python developer,Cast Software,"Bangalore, Karnataka",800000.0,1000000.0,2022-06-26 06:20:48+00:00,Bangalore,900000.0,True,False,False,False,False,False,False,False,False,False,False
+2658062372,python developer,Python Developer,CES Information Technologies,India,0.0,1200000.0,2021-11-19 06:16:25+00:00,India,600000.0,True,True,False,False,False,False,False,False,False,False,False
+4686703881,python developer,Python Developer,,"Dehradun, Uttarakhand",,,2024-05-10 07:38:43+00:00,Dehradun,,True,True,True,False,False,True,False,False,False,False,False
+3064220306,python developer,python developer,Natalie Consultants,India,1200000.0,2800000.0,2022-04-20 05:20:45+00:00,India,2000000.0,True,False,False,False,False,True,False,False,False,False,False
+4514376571,python developer,Python Developer,Qrata,India,2000000.0,4500000.0,2024-01-07 15:08:04+00:00,India,3250000.0,True,False,False,False,False,False,False,False,False,False,False
+5395387040,python developer,Python developer,Dolat Capital Market Private Ltd.,"Mumbai, Maharashtra",800000.0,1000000.0,2025-09-12 05:58:36+00:00,Mumbai,900000.0,True,False,False,False,False,False,False,False,False,False,False
+5916908389,python developer,Python Developer,Engineer Master Solution Pvt. Ltd.,"Indore, Madhya Pradesh",300000.0,1000000.0,2026-10-07 16:45:24+00:00,Indore,650000.0,True,False,False,False,False,False,False,False,False,False,False
+5963448868,python developer,Python Developer,FactEntry,"Vellore, Tamil Nadu",,,2026-11-12 22:12:02+00:00,Vellore,,True,False,False,False,False,False,False,False,False,False,False
+2128687008,python developer,Python Developer,WolfPack Studios,India,500000.0,1200000.0,2021-04-20 14:20:36+00:00,India,850000.0,True,True,False,False,False,False,False,True,False,False,False
+2631733706,python developer,Python Developer,CES Information Technologies,"Hyderabad, Telangana",0.0,1400000.0,2021-11-11 04:22:48+00:00,Hyderabad,700000.0,True,True,False,False,False,False,False,False,False,False,False
+1714382986,python developer,Python Developer,91social,"Bangalore, Karnataka",500000.0,1800000.0,2020-09-20 02:07:48+00:00,Bangalore,1150000.0,True,False,False,False,False,False,False,False,False,False,False
+3002148982,python developer,Python Developer,TrustCheckr,"Bangalore, Karnataka",600000.0,1000000.0,2022-03-27 05:15:18+00:00,Bangalore,800000.0,True,False,False,False,False,False,False,False,False,False,False
+2773784168,python developer,Python Developer,Retain The Star,India,1500000.0,2000000.0,2021-12-29 04:19:51+00:00,India,1750000.0,True,False,False,False,False,False,False,False,False,False,False
+2297742676,python developer,Python Developer,CIEL HR Services,India,1000000.0,2000000.0,2021-07-03 21:20:26+00:00,India,1500000.0,True,False,False,False,False,False,False,False,False,False,False
+4992020454,python developer,Python Developer,The People Specialists,"Hyderabad, Telangana",600000.0,800000.0,2024-12-30 12:10:34+00:00,Hyderabad,700000.0,True,False,False,False,False,False,False,False,False,False,False
+4066883894,python developer,Python Developer,JRD Systems,"Bangalore, Karnataka",400000.0,800000.0,2023-04-28 10:13:52+00:00,Bangalore,600000.0,True,True,False,False,False,False,False,True,True,False,False
+5718442708,python developer,Python Developer,Resources Valley,"Udaipur, Rajasthan",800000.0,1500000.0,2026-05-04 12:24:54+00:00,Udaipur,1150000.0,True,False,False,False,False,False,False,True,False,False,False
+5727088345,python developer,Python Developer,Acura Solution,India,,,2026-05-13 01:57:36+00:00,India,,True,False,False,False,False,False,False,False,False,False,False
+5322590990,python developer,Python Developer,NeoGenCode Technologies Pvt Ltd,India,800000.0,1200000.0,2025-07-26 05:56:54+00:00,India,1000000.0,True,True,False,False,False,False,False,False,False,False,False
+1171507863,python developer,Python Developer,Artificial Learning Systems,"Bangalore, Karnataka",300000.0,1500000.0,2019-06-05 21:12:12+00:00,Bangalore,900000.0,True,False,False,False,False,False,False,False,False,False,False
+3138985687,python developer,Python Developer,wrackle,India,800000.0,2500000.0,2022-05-16 05:27:58+00:00,India,1650000.0,True,False,False,False,False,False,False,False,False,False,False
+5923258646,python developer,Python Developer,Techwave Inc,"Hyderabad, Telangana",500000.0,1600000.0,2026-10-11 16:59:11+00:00,Hyderabad,1050000.0,True,False,False,False,False,False,False,False,False,False,False
+5632840245,python developer,Python developer,NeoGenCode Technologies Pvt Ltd,"Pune, Maharashtra",800000.0,1500000.0,2026-02-17 11:51:52+00:00,Pune,1150000.0,True,False,False,False,False,False,False,False,False,False,False
+5963444579,python developer,Python Developer,CloudThat,"Mumbai, Maharashtra",,,2026-11-12 22:09:37+00:00,Mumbai,,True,False,False,False,False,False,False,False,False,False,False
+2940980492,python developer,Python Developer,accubits technologies inc,India,400000.0,1000000.0,2022-03-03 05:05:19+00:00,India,700000.0,True,False,False,False,False,False,False,False,False,False,False
+4514376570,python developer,Python Developer,Qrata,India,2900000.0,3500000.0,2024-01-07 15:08:04+00:00,India,3200000.0,True,False,True,False,False,False,True,False,False,False,False
+2092427815,python developer,Python Developer,Exponentia DataLabs,"Mumbai, Maharashtra",400000.0,1000000.0,2021-04-02 04:48:43+00:00,Mumbai,700000.0,True,False,False,False,False,False,False,False,False,False,False
+4579520393,python developer,Python Developer,Matrix Marketers,"Mohali, Punjab",500000.0,1000000.0,2024-02-23 16:13:09+00:00,Mohali,750000.0,True,False,False,False,False,False,False,False,False,False,False
+5975059782,python developer,Python Developer,Vysystem pvt Ltd,"Bangalore, Karnataka",1800000.0,2900000.0,2026-11-22 18:41:44+00:00,Bangalore,2350000.0,True,False,False,False,False,False,False,False,False,False,False
+2182384173,python developer,Python Developer,Ellicium Solutions Private Limited,"Pune, Maharashtra",0.0,400000.0,2021-05-13 14:33:36+00:00,Pune,200000.0,True,False,False,False,False,False,False,False,False,False,False
+5727278740,python developer,Python Developer,Acura Solution,India,,,2026-05-13 02:18:25+00:00,India,,True,False,False,False,False,False,False,False,False,False,False
+4801538881,python developer,Python Developer,Leadferry,"Thiruvananthapuram, Kerala",,,2024-07-31 03:14:13+00:00,Thiruvananthapuram,,True,False,False,False,False,False,False,False,False,False,False
+2921027948,python developer,Python Developer,Fragma Data Systems,"Chennai, Tamil Nadu",550000.0,1500000.0,2022-02-24 04:55:02+00:00,Chennai,1025000.0,True,False,False,False,False,False,False,False,True,False,False
+3471937127,python developer,Python Developer,Zigram,India,900000.0,1600000.0,2022-09-09 06:45:16+00:00,India,1250000.0,True,False,False,False,False,False,False,False,False,False,False
+2471002373,python developer,Python Developer,Semperfi Solution,"Bangalore, Karnataka",500000.0,1800000.0,2021-09-19 04:08:48+00:00,Bangalore,1150000.0,True,False,False,False,False,False,False,False,False,False,False
+5923206120,python developer,Python Developer,bjshomedelivery,"Chandigarh, India",500000.0,1500000.0,2026-10-11 16:43:11+00:00,Chandigarh,1000000.0,True,False,False,False,False,False,False,False,False,False,False
+5618649663,python developer,Python Developer,Tradelab Software Private Limited,"Bangalore, Karnataka",1000000.0,1500000.0,2026-02-07 11:42:28+00:00,Bangalore,1250000.0,True,False,False,False,False,False,False,False,False,False,False
+5588939823,python developer,Python Developer,prep study,"Bangalore, Karnataka",1000000.0,1500000.0,2026-01-17 11:11:54+00:00,Bangalore,1250000.0,True,False,False,False,False,False,False,False,False,False,False
+2653476350,python developer,Python Developer,Edumyra,"Mumbai, Maharashtra",400000.0,600000.0,2021-11-18 04:24:01+00:00,Mumbai,500000.0,True,False,False,False,False,False,False,False,False,False,False
+5616947388,python developer,Python Developer,Tops Infosolutions,"Ahmedabad, Gujarat",700000.0,1100000.0,2026-02-06 11:32:26+00:00,Ahmedabad,900000.0,True,True,False,False,False,False,False,True,False,False,False
+5503837550,python developer,Python Developer,NAVVYASA CONSULTING PRIVATE LIMITED,India,,,2025-11-20 00:58:18+00:00,India,,True,False,True,False,False,False,False,False,False,False,False
+5333342098,python developer,Python Developer,Deqode,"Mumbai, Maharashtra",800000.0,1300000.0,2025-08-02 05:31:51+00:00,Mumbai,1050000.0,True,True,False,False,False,False,False,True,False,False,False
+3873655845,python developer,Python Developer,Microlent Systems,"Jodhpur, Rajasthan",100000.0,600000.0,2023-01-25 06:35:05+00:00,Jodhpur,350000.0,True,False,False,False,False,False,False,False,False,False,False
+3370423342,python developer,Python Developer,SynRadar,"Mumbai, Maharashtra",500000.0,1000000.0,2022-08-03 06:40:27+00:00,Mumbai,750000.0,True,False,False,False,False,False,True,True,False,False,False
+5243343406,python developer,Python Developer,Topcoder,"Noida, Ghaziabad",,,2025-06-11 03:07:35+00:00,Noida,,True,True,False,False,False,False,False,True,False,False,False
+5709155610,python developer,Python Developer,Tradelab Technologies,"Bangalore, Karnataka",1000000.0,1500000.0,2026-04-24 11:55:13+00:00,Bangalore,1250000.0,True,False,False,False,False,False,False,False,False,False,False
+5953174490,python developer,Python Developer,embIND Embitel Technologies,India,,,2026-11-04 22:02:34+00:00,India,,True,False,False,False,False,False,False,False,False,False,False
+2709289125,python developer,Python Developer,Innovatily,"Bangalore, Karnataka",0.0,1000000.0,2021-12-05 03:01:04+00:00,Bangalore,500000.0,True,True,True,False,False,False,False,False,False,False,False
+1348032189,python developer,Python Developer,Azine Technologies,"Ahmedabad, Gujarat",500000.0,1000000.0,2019-11-22 08:13:12+00:00,Ahmedabad,750000.0,True,False,False,False,False,False,True,False,False,False,False
+4469529524,python developer,Python Developer,MyOperator - VoiceTree Technologies,India,1000000.0,1500000.0,2023-12-08 15:01:04+00:00,India,1250000.0,True,False,False,False,False,False,False,False,False,False,False
+5996304521,business analyst,Senior Business Analyst I,RX Global,"Chennai, Tamil Nadu",,,2026-12-09 23:02:49+00:00,Chennai,,False,False,False,False,False,False,False,False,False,False,False
+5996304526,business analyst,"Specialist, Business Analyst – Content Studio",MSD,"Hyderabad, Telangana",,,2026-12-09 23:02:49+00:00,Hyderabad,,False,False,False,False,False,False,False,False,False,False,False
+5988436825,business analyst,Business Analyst,Trigent Software Private Limited,"Yerwada, Pune",2600000.0,2800000.0,2026-12-04 00:27:58+00:00,Yerwada,2700000.0,False,False,False,False,False,False,False,False,False,False,False
+5976703881,business analyst,Business Analyst,Dev Technosys Pvt. Ltd.,"Jaipur, Rajasthan",300000.0,800000.0,2026-11-24 09:37:16+00:00,Jaipur,550000.0,False,False,False,False,False,False,False,False,False,False,False
+5966478725,business analyst,Business analyst,Devdort,"Delhi, India",1080000.0,1200000.0,2026-11-15 09:34:19+00:00,Delhi,1140000.0,False,False,False,False,False,False,False,False,False,False,False
+5986637558,business analyst,Business Analyst,Fulcrum Digital,"Warje, Pune",,,2026-12-03 00:50:30+00:00,Warje,,False,False,False,False,False,False,False,False,False,False,False
+5986637634,business analyst,Business Analyst,Innefu Labs Limited,"Jammu, Jammu and Kashmir",700000.0,700000.0,2026-12-03 00:50:59+00:00,Jammu,700000.0,False,False,False,False,False,False,False,False,False,False,False
+5986634013,business analyst,- Business Analyst,Trigent Software Private Limited,"Richmond Town, Bangalore",800000.0,800000.0,2026-12-03 00:27:25+00:00,Richmond Town,800000.0,False,False,False,False,False,False,False,False,False,False,False
+5986637648,business analyst,Business Analyst,Innefu Labs Limited,"Maurya Enclave, North West Delhi",1000000.0,2000000.0,2026-12-03 00:50:59+00:00,Maurya Enclave,1500000.0,False,False,False,False,False,False,False,False,False,False,False
+1509166858,business analyst,Business Analyst,Lincode Labs India Pvt Ltd,"Bangalore, Karnataka",400000.0,800000.0,2020-03-31 19:47:07+00:00,Bangalore,600000.0,False,False,False,False,False,False,False,False,False,False,False
+5954484884,business analyst,Business Analyst,NewVison,India,,,2026-11-05 21:48:01+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5922057803,business analyst,Business Analyst,ProPMO Services Private Limited,"Bangalore, Karnataka",400000.0,800000.0,2026-10-10 16:42:39+00:00,Bangalore,600000.0,False,False,False,False,False,False,False,False,False,False,False
+5975250680,business analyst,Business Analyst,IKS Health,"Hyderabad, Telangana",,,2026-11-22 22:20:07+00:00,Hyderabad,,False,False,False,False,False,False,False,False,False,False,True
+5337950212,business analyst,Business Analyst,Wissen Technology,"Hyderabad, Telangana",,,2025-08-05 08:19:57+00:00,Hyderabad,,False,True,False,False,False,False,False,False,False,False,False
+4686706417,business analyst,Business Analyst,,"Noida, Ghaziabad",,,2024-05-10 07:39:01+00:00,Noida,,False,False,False,False,False,False,False,False,False,False,False
+3166190744,business analyst,Business Analyst,PopcornApps,"Hyderabad, Telangana",200000.0,1000000.0,2022-05-25 05:32:48+00:00,Hyderabad,600000.0,False,False,False,False,False,False,False,False,False,False,False
+5988300345,business analyst,Business Analyst,IKS Health,"Mumbai, Maharashtra",,,2026-12-03 22:34:18+00:00,Mumbai,,False,False,False,False,False,False,False,False,False,False,False
+1788701062,business analyst,Business Analyst,Presidency University,"Bangalore, Karnataka",0.0,500000.0,2020-10-29 02:45:11+00:00,Bangalore,250000.0,False,False,False,False,False,False,False,False,False,False,False
+5954477723,business analyst,Business Analyst,In Touch,"Hyderabad, Telangana",,,2026-11-05 21:45:36+00:00,Hyderabad,,False,False,False,False,False,False,False,False,False,False,False
+5961869855,business analyst,Business Analyst,In Touch,"Bangalore, Karnataka",,,2026-11-11 22:07:25+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
+3900854302,business analyst,Business Analyst,Ebizz Infotech,"Surat, Gujarat",120000.0,300000.0,2023-02-04 06:16:41+00:00,Surat,210000.0,False,False,False,False,False,False,False,False,False,False,False
+3710148607,business analyst,Business Analyst,Mithra Global,"Mumbai, Maharashtra",1200000.0,1300000.0,2022-11-22 05:54:55+00:00,Mumbai,1250000.0,False,False,False,False,False,False,False,False,False,False,False
+5889523406,business analyst,Business Analyst,Manras,"Noida, Ghaziabad",,,2026-09-18 21:38:57+00:00,Noida,,False,False,False,False,False,False,False,False,False,False,False
+5503836817,business analyst,Business Analyst,Vision Infotech,"Surat, Gujarat",,,2025-11-20 00:58:11+00:00,Surat,,False,False,False,False,False,False,False,False,False,False,False
+2609531597,business analyst,Business Analyst,Texila American University,"Coimbatore, Tamil Nadu",0.0,700000.0,2021-11-04 03:52:47+00:00,Coimbatore,350000.0,False,False,False,False,False,False,False,False,False,False,False
+5719182260,business analyst,Business Analyst,Redfoxa Careerlink Pvt Ltd,"Bangalore, Karnataka",400000.0,450000.0,2026-05-05 12:11:01+00:00,Bangalore,425000.0,False,False,False,False,False,False,False,False,False,False,True
+3266737478,business analyst,Business Analyst,Sigma Infosolutions,"Bangalore, Karnataka",1200000.0,1500000.0,2022-06-28 06:28:21+00:00,Bangalore,1350000.0,False,False,False,False,False,False,False,False,False,False,False
+5963435612,business analyst,Business Analyst,ACTOWIZ SOLUTIONS,"Ahmedabad, Gujarat",,,2026-11-12 22:05:53+00:00,Ahmedabad,,False,False,True,False,False,False,False,False,False,False,False
+5963458765,business analyst,Business Analyst,Cloud Analogy,"Noida, Ghaziabad",,,2026-11-12 22:17:23+00:00,Noida,,False,False,False,False,False,False,False,False,False,False,False
+5973109201,business analyst,Business Analyst,embIND Embitel Technologies,India,,,2026-11-20 22:32:57+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5728412938,business analyst,Business Analyst,Acura Solution,"Delhi, India",,,2026-05-14 02:25:13+00:00,Delhi,,False,False,True,False,False,False,False,False,False,False,False
+5952342536,business analyst,Business Analyst,T & M Services Consulting Private Limited,"Noida, Ghaziabad",,,2026-11-04 09:10:05+00:00,Noida,,False,False,False,False,False,False,False,False,False,False,False
+1171506747,business analyst,Business Analyst,Ixora Global Services,"Gurgaon, Haryana",12.0,144.0,2019-06-05 21:12:02+00:00,Gurgaon,78.0,False,False,False,False,False,False,False,False,False,False,False
+5963433826,business analyst,Business Analyst,Cloud Analogy,"Noida, Ghaziabad",,,2026-11-12 22:04:28+00:00,Noida,,False,False,False,False,False,False,False,False,False,False,False
+5255506980,business analyst,Business Analyst,NeoGenCode Technologies Pvt Ltd,India,1000000.0,2200000.0,2025-06-18 05:21:07+00:00,India,1600000.0,False,False,False,False,False,False,False,False,False,False,False
+5849525633,business analyst,Business Analyst,Nexuslink Services India Pvt ltd,"Ahmedabad, Gujarat",450000.0,700000.0,2026-08-20 16:03:51+00:00,Ahmedabad,575000.0,False,False,False,False,False,False,False,False,False,False,False
+5727133034,business analyst,Business Analyst,MM Staffing & Career Consultants,"Bangalore, Karnataka",600000.0,600000.0,2026-05-13 02:03:54+00:00,Bangalore,600000.0,False,False,False,False,False,False,False,False,False,False,False
+5994803615,business analyst,Business Analyst,IBS Software,India,,,2026-12-08 22:28:26+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+3433222166,business analyst,Business Analyst,Myrsa Technology Solutions,"Thane, Maharashtra",300000.0,500000.0,2022-08-26 06:41:27+00:00,Thane,400000.0,False,False,False,False,False,False,False,False,False,False,False
+2583051695,business analyst,Business Analyst,IRIS BUSINESS SERVICES LIMITED,"Navi Mumbai, Maharashtra",0.0,600000.0,2021-10-27 08:24:59+00:00,Navi Mumbai,300000.0,False,False,False,False,False,False,False,False,False,False,False
+4794473965,business analyst,Business Analyst,Vmultiply solutions,"Noida, Ghaziabad",200000.0,400000.0,2024-07-25 10:51:47+00:00,Noida,300000.0,False,False,False,False,False,False,False,False,False,False,False
+3502543793,business analyst,Business Analyst,Wolken Software,"Bangalore, Karnataka",1500000.0,2500000.0,2022-09-20 07:05:20+00:00,Bangalore,2000000.0,False,False,False,False,False,False,False,False,False,False,False
+4091518943,business analyst,Business Analyst,Ebizz Infotech,"Surat, Gujarat",120000.0,300000.0,2023-05-10 15:58:30+00:00,Surat,210000.0,False,False,False,False,False,False,False,False,False,False,False
+5916869225,business analyst,Business Analyst,Innover Systems,"Pune, Maharashtra",600000.0,1000000.0,2026-10-07 16:37:40+00:00,Pune,800000.0,False,False,False,False,False,False,False,False,False,False,False
+5916868600,business analyst,Business Analyst,Dynarex Technologies PvtLtd,"Mohali, Punjab",700000.0,900000.0,2026-10-07 16:37:32+00:00,Mohali,800000.0,False,False,False,False,False,False,False,False,False,False,False
+5963439189,business analyst,Business Analyst,Cloud Analogy,"Chandigarh, India",,,2026-11-12 22:08:03+00:00,Chandigarh,,False,False,False,False,False,False,False,False,False,False,False
+5120355680,business analyst,Business Analyst,Talhive,"Bangalore, Karnataka",,,2025-04-01 01:23:35+00:00,Bangalore,,False,False,True,False,False,False,False,False,False,False,False
+5728332881,business analyst,Business Analyst,Acura Solution,"Gurgaon, Haryana",,,2026-05-14 02:17:45+00:00,Gurgaon,,False,False,False,False,False,False,False,False,False,False,False
+5994803680,business analyst,Business Analyst,EXL,"Uttar Pradesh, India",,,2026-12-08 22:28:33+00:00,Uttar Pradesh,,False,False,False,False,False,False,False,False,False,False,False
+5015650325,business analyst,Business Analyst,Forerunner Consultancy Services,"Pune, Maharashtra",,,2025-01-18 17:37:54+00:00,Pune,,False,False,True,False,False,False,False,False,False,False,False
+5889601489,business analyst,Business Analyst,MedTourEasy,India,600000.0,600000.0,2026-09-18 22:03:33+00:00,India,600000.0,False,False,False,False,False,False,False,False,False,False,False
+5329708622,business analyst,Business Analyst,Topcoder,"Noida, Ghaziabad",,,2025-07-31 17:07:34+00:00,Noida,,False,False,True,True,False,False,False,False,False,False,False
+5947075638,business analyst,Business Analyst,Vistex Career,"Hyderabad, Telangana",,,2026-10-30 21:20:22+00:00,Hyderabad,,False,False,False,False,False,False,False,False,False,False,False
+5727143893,business analyst,Business Analyst,Mantras2Success,"Gandhinagar, Gujarat",600000.0,600000.0,2026-05-13 02:04:48+00:00,Gandhinagar,600000.0,False,False,False,False,False,False,False,False,False,False,False
+5877296390,business analyst,Business Analyst,Cassini Systems,"Injambakkam, Chennai",,,2026-09-09 21:38:53+00:00,Injambakkam,,False,False,False,False,False,False,False,False,False,False,False
+4686706474,business analyst,Business Analyst,,"Chennai, Tamil Nadu",,,2024-05-10 07:39:01+00:00,Chennai,,False,False,True,False,False,False,False,False,False,False,True
+3911379858,business analyst,Business Analyst,Codebuddy Pvt. Ltd.,"Kolkata, West Bengal",300000.0,400000.0,2023-02-08 06:25:23+00:00,Kolkata,350000.0,False,False,False,False,False,False,False,False,False,False,False
+3592404194,business analyst,Business Analyst,HyreSpree,"Hyderabad, Telangana",1500000.0,2000000.0,2022-10-16 05:44:14+00:00,Hyderabad,1750000.0,False,True,False,False,False,True,False,False,False,False,False
+5822020256,business analyst,Business Analyst,iprogrammer,"Pune, Maharashtra",,,2026-07-31 10:42:26+00:00,Pune,,False,False,False,False,False,False,False,False,False,False,False
+5336689187,business analyst,Business Analysts,EWU,"Kochi, Ernakulam",200000.0,300000.0,2025-08-04 05:33:06+00:00,Kochi,250000.0,False,True,True,False,False,False,False,False,False,False,False
+4855312747,business analyst,Business Analyst,Litpix Studio Private Limited,"Jaipur, Rajasthan",200000.0,400000.0,2024-09-07 10:59:13+00:00,Jaipur,300000.0,False,False,False,False,False,False,False,False,False,False,False
+2933962322,business analyst,Business Analyst,Unnati,"Delhi, India",700000.0,800000.0,2022-03-01 04:54:07+00:00,Delhi,750000.0,False,False,False,False,False,False,False,False,False,False,False
+5750260075,business analyst,Business Analyst,NebuLogic Technologies,"Hyderabad, Telangana",800000.0,1200000.0,2026-06-03 13:04:26+00:00,Hyderabad,1000000.0,False,False,False,False,False,False,False,False,False,False,False
+5986276348,business analyst,Business Analyst,Timble Technologies,"Delhi, India",200000.0,500000.0,2026-12-02 18:46:16+00:00,Delhi,350000.0,False,False,False,False,False,False,False,False,False,False,False
+5861243168,business analyst,Business Analyst,Right Advisors,"Bangalore, Karnataka",600000.0,600000.0,2026-08-29 21:04:51+00:00,Bangalore,600000.0,False,False,False,False,False,False,False,False,False,False,False
+5988275501,business analyst,Business Analyst,Quality Engineering,India,,,2026-12-03 22:14:41+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5722083454,business analyst,Business Analyst,Emids,India,,,2026-05-08 02:14:04+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5549958855,business analyst,Business Analyst,Vistex Career,"Kyasaram, Hyderabad",,,2025-12-20 23:54:48+00:00,Kyasaram,,False,False,False,False,False,False,False,False,False,False,False
+5977136544,business analyst,Business Analyst,kanhasoft,"Ahmedabad, Gujarat",1000000.0,1200000.0,2026-11-24 18:42:49+00:00,Ahmedabad,1100000.0,False,False,True,False,False,False,False,False,False,False,False
+5986475133,business analyst,Business Analyst,Accenture,India,,,2026-12-02 22:18:52+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5989023481,business analyst,Business Analyst,People Prime Worldwide,"Hyderabad, Telangana",,,2026-12-04 09:44:32+00:00,Hyderabad,,False,False,False,False,False,False,False,False,False,False,False
+5846911659,business analyst,Business Analyst,Financial Services,India,600000.0,600000.0,2026-08-18 20:48:13+00:00,India,600000.0,False,False,False,False,False,False,False,False,False,False,False
+5992570570,business analyst,Business Analyst,Quality Engineering,India,,,2026-12-06 22:34:12+00:00,India,,False,False,True,False,False,True,False,False,False,False,False
+4386562594,business analyst,Business Analyst,RadicalStart Infolab Private Limted,"Madurai, Tamil Nadu",200000.0,300000.0,2023-10-22 13:47:49+00:00,Madurai,250000.0,False,False,True,False,False,False,False,False,False,False,False
+4686706698,business analyst,Business Analyst,,"Noida, Ghaziabad",,,2024-05-10 07:39:03+00:00,Noida,,False,False,True,False,False,False,False,False,False,False,False
+5980912869,business analyst,Business Analyst,Capco,"Chennai, Tamil Nadu",,,2026-11-27 22:26:43+00:00,Chennai,,False,False,False,False,False,False,False,False,False,False,False
+4686705910,business analyst,Business Analyst,,"Noida, Ghaziabad",,,2024-05-10 07:38:58+00:00,Noida,,False,False,False,False,False,False,False,False,False,False,False
+5980913171,business analyst,Business Analyst,Applied Information Sciences,India,,,2026-11-27 22:27:02+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+4801519596,business analyst,Business Analyst,Miro,"Chennai, Tamil Nadu",,,2024-07-31 03:12:25+00:00,Chennai,,False,False,False,False,False,False,False,False,False,False,False
+2766491353,business analyst,Business Analyst,DIGITAL BRAIN MEDIA,"Lucknow, Uttar Pradesh",0.0,600000.0,2021-12-25 04:19:03+00:00,Lucknow,300000.0,False,False,False,False,False,False,False,False,False,False,False
+5916866843,business analyst,Business Analyst,Amukha Technologies Private Limited,"Mumbai, Maharashtra",600000.0,1200000.0,2026-10-07 16:37:15+00:00,Mumbai,900000.0,False,False,False,False,False,False,False,False,False,False,False
+5239552785,business analyst,Business Analyst,layer tech IT solutions,"Hyderabad, Telangana",300000.0,500000.0,2025-06-08 05:07:20+00:00,Hyderabad,400000.0,False,False,False,False,False,False,False,False,False,False,False
+5941578279,business analyst,Business Analyst,Accenture,India,,,2026-10-25 21:33:26+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5966096135,business analyst,Business Analyst,Srijan Technologies,"Mini Sectt., Gurgaon",,,2026-11-14 22:27:32+00:00,Mini Sectt.,,False,False,False,False,False,False,False,False,False,False,False
+5982717767,business analyst,Business Analyst,Accenture,India,,,2026-11-29 22:10:51+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5941587835,business analyst,Business Analyst,GEB,India,,,2026-10-25 21:40:53+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+4964034326,business analyst,Business Analyst,TIGI HR Solution Pvt. Ltd.,"Ahmedabad, Gujarat",100000.0,500000.0,2024-12-05 12:59:30+00:00,Ahmedabad,300000.0,False,False,False,False,False,False,False,False,False,False,False
+3064219213,business analyst,Business Analyst,Natalie Consultants,India,800000.0,1400000.0,2022-04-20 05:20:34+00:00,India,1100000.0,False,False,False,False,False,False,False,False,False,False,False
+3032213576,business analyst,Business Analyst,Unnati,"Pune, Maharashtra",0.0,1200000.0,2022-04-07 05:26:01+00:00,Pune,600000.0,False,False,False,False,False,False,False,False,False,False,False
+2048958856,business analyst,Business Analyst.,Andesoft Consulting,"Mumbai, Maharashtra",0.0,1500000.0,2021-03-13 04:37:03+00:00,Mumbai,750000.0,False,False,False,False,False,False,False,False,False,False,False
+3048034030,business analyst,Business Analyst,GreedyGame,"Bangalore, Karnataka",400000.0,1200000.0,2022-04-13 05:20:02+00:00,Bangalore,800000.0,False,False,False,False,False,False,False,False,False,False,False
+2468164053,business analyst,Business Analyst,Aureus Tech Systems,"Hyderabad, Telangana",750000.0,2200000.0,2021-09-18 05:50:11+00:00,Hyderabad,1475000.0,False,False,False,False,False,False,False,False,False,False,False
+5963452819,business analyst,Business Analyst,Casepoint,"Surat, Gujarat",,,2026-11-12 22:13:48+00:00,Surat,,False,False,False,False,False,False,False,False,False,False,False
+5042641487,business analyst,Business Analyst,Affine,"Bangalore, Karnataka",,,2025-02-08 13:35:07+00:00,Bangalore,,False,True,True,False,True,False,False,False,False,True,False
+2330850843,business analyst,Business Analyst,Recruiting India,"Chennai, Tamil Nadu",1200000.0,1400000.0,2021-07-20 22:47:34+00:00,Chennai,1300000.0,False,False,False,False,False,False,False,False,False,False,True
+5211779262,business analyst,Business Analyst,Wissen Technology,"Bangalore, Karnataka",600000.0,2400000.0,2025-05-23 06:51:59+00:00,Bangalore,1500000.0,False,True,False,False,False,False,False,False,False,False,False
+5933461680,business analyst,Business Analyst,Accenture,India,,,2026-10-18 21:30:37+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5933444769,business analyst,Business Analyst,Accenture,India,,,2026-10-18 21:13:47+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5919328337,business analyst,Business Analyst,Sagility,India,,,2026-10-08 21:49:24+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+4686706662,business analyst,Business Analyst,,"Gurgaon, Haryana",,,2024-05-10 07:39:03+00:00,Gurgaon,,False,False,False,False,False,False,False,False,False,False,False
+4946581659,business analyst,Business Analyst,Merck,India,,,2024-11-21 17:15:12+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5889516777,business analyst,Business Analyst,Cityscope,"Mumbai, Maharashtra",,,2026-09-18 21:34:55+00:00,Mumbai,,False,False,False,False,False,False,False,False,False,False,False
+5982737014,business analyst,Business Analyst,Quality Engineering,India,,,2026-11-29 22:38:43+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+3632177861,business analyst,Business Analyst,White Collar Org,"Jaipur, Rajasthan",400000.0,1200000.0,2022-10-28 05:57:34+00:00,Jaipur,800000.0,False,False,True,False,False,False,False,False,False,False,False
+2742136028,business analyst,Business Analyst,Krish Technolabs,"Ahmedabad, Gujarat",0.0,700000.0,2021-12-16 05:52:38+00:00,Ahmedabad,350000.0,False,False,False,False,False,False,False,False,False,False,False
+2853928094,business analyst,Business Analyst,Multi Recruit,"Bangalore, Karnataka",0.0,1500000.0,2022-01-30 04:34:28+00:00,Bangalore,750000.0,False,False,False,False,False,False,False,False,False,False,False
+4686707823,business analyst,Business Analyst,,"Thane, Maharashtra",,,2024-05-10 07:39:12+00:00,Thane,,False,False,False,False,False,False,False,False,False,False,False
+4686707327,business analyst,Business Analyst,,"Delhi, India",,,2024-05-10 07:39:08+00:00,Delhi,,False,False,False,False,False,False,False,False,False,False,False
+5917382696,business analyst,Business Analyst,Pratham Software,"Jaipur, Rajasthan",,,2026-10-07 22:06:35+00:00,Jaipur,,False,False,False,False,False,False,False,False,False,False,False
+5963461258,business analyst,Business Analyst,Aurum PropTech,"New Yogakshema, Mumbai",,,2026-11-12 22:18:55+00:00,New Yogakshema,,False,False,False,False,False,False,False,False,False,False,False
+5966072545,business analyst,Business Analyst,iTech India,"Chennai, Tamil Nadu",,,2026-11-14 22:06:13+00:00,Chennai,,False,False,False,False,False,False,False,False,False,False,False
+5966089588,business analyst,Business Analyst,NOV,"Kochi, Ernakulam",,,2026-11-14 22:23:03+00:00,Kochi,,False,False,False,False,False,False,False,False,False,False,False
+5266460273,business analyst,Business Analyst,TIGI HR Solution Pvt. Ltd.,"Bangalore, Karnataka",1000000.0,1500000.0,2025-06-25 05:06:27+00:00,Bangalore,1250000.0,False,False,False,False,False,False,False,False,False,False,False
+2478113152,business analyst,Business Analyst,i-Lanam Technologies,"Ahmedabad, Gujarat",0.0,200000.0,2021-09-22 04:47:03+00:00,Ahmedabad,100000.0,False,False,False,False,False,False,False,False,False,False,False
+4596884484,business analyst,Business Analyst,UpSolve Solutions LLP,"Mumbai, Maharashtra",400000.0,800000.0,2024-03-07 15:29:34+00:00,Mumbai,600000.0,False,False,False,False,False,False,False,False,False,False,False
+5977109938,business analyst,Business Analyst,Pearson,"Chennai, Tamil Nadu",,,2026-11-24 18:21:15+00:00,Chennai,,False,False,False,False,False,False,False,False,False,False,False
+5900348941,business analyst,Business Analyst,StoneX,"Vadgaon Sheri, Pune",,,2026-09-27 11:04:31+00:00,Vadgaon Sheri,,False,False,False,False,False,False,False,False,False,False,False
+5905892199,business analyst,Business Analyst,Accenture,India,,,2026-10-01 21:13:54+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5958335370,business analyst,Business Analyst,EXL,India,,,2026-11-08 23:17:44+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5905906205,business analyst,Business Analyst,Accenture,India,,,2026-10-01 21:22:11+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5982735695,business analyst,Business Analyst,Accenture,India,,,2026-11-29 22:36:45+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5982734468,business analyst,Business Analyst,Accenture,India,,,2026-11-29 22:34:49+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5983458070,business analyst,Business Analyst,Accenture,India,,,2026-11-30 22:36:37+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5953157847,business analyst,Business Analyst,Accenture,India,,,2026-11-04 21:52:28+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5979849739,business analyst,Business Analyst,Accenture,India,,,2026-11-26 22:10:43+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5964776803,business analyst,Business Analyst,Accenture,India,,,2026-11-13 22:22:43+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5986480009,business analyst,Business Analyst,Accenture,India,,,2026-12-02 22:27:17+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5991345676,business analyst,Business Analyst,Accenture,India,,,2026-12-05 22:31:43+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5991328038,business analyst,Business Analyst,Accenture,India,,,2026-12-05 22:18:00+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5991316690,business analyst,Business Analyst,Accenture,India,,,2026-12-05 22:09:29+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5957220353,business analyst,Business Analyst,Accenture,India,,,2026-11-07 22:25:56+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5991346246,business analyst,Business Analyst,Accenture,India,,,2026-12-05 22:32:31+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5954476107,business analyst,Business Analyst,Accenture,India,,,2026-11-05 21:44:54+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5992556969,business analyst,Business Analyst,Accenture,India,,,2026-12-06 22:17:35+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5996265740,business analyst,Business Analyst,Accenture,India,,,2026-12-09 22:25:08+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5932391165,business analyst,Business Analyst,Accenture,India,,,2026-10-17 21:41:35+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+2384737427,business analyst,Business Analyst,Cibirix,"Indore, Madhya Pradesh",400000.0,700000.0,2021-08-15 21:16:21+00:00,Indore,550000.0,False,False,True,False,False,False,False,False,False,False,False
+2050583377,business analyst,Business Analyst,Ally Software LLP,"Bangalore, Karnataka",,,2021-03-14 04:28:32+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,True
+5889511359,business analyst,Business Analyst,Artiset,"Noida, Ghaziabad",,,2026-09-18 21:31:24+00:00,Noida,,False,False,True,True,False,False,False,False,False,False,False
+5684977522,business analyst,Business Analyst,Risosu Consulting LLP,"Mumbai, Maharashtra",300000.0,600000.0,2026-04-01 11:39:35+00:00,Mumbai,450000.0,False,False,False,False,False,False,False,False,False,False,False
+5693603979,business analyst,Business Analyst,Accenture,India,,,2026-04-09 01:47:37+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5905877945,business analyst,Business Analyst,Accenture,India,,,2026-10-01 21:06:54+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5905877743,business analyst,Business Analyst,Accenture,India,,,2026-10-01 21:06:49+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5741541033,business analyst,Business Analyst,Accenture,India,,,2026-05-27 02:25:33+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5905908317,business analyst,Business Analyst,Accenture,India,,,2026-10-01 21:23:26+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5905885342,business analyst,Business Analyst,Accenture,India,,,2026-10-01 21:09:48+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5905885896,business analyst,Business Analyst,Accenture,India,,,2026-10-01 21:10:09+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5949506498,business analyst,Business Analyst,Accenture,India,,,2026-11-01 21:33:55+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5960520406,business analyst,Business Analyst,Accenture,India,,,2026-11-10 22:11:59+00:00,India,,False,False,False,False,False,False,False,False,False,False,False
+5963067083,business analyst,Business Analyst,Weekday AI,"Bangalore, Karnataka",,,2026-11-12 18:12:39+00:00,Bangalore,,False,False,False,False,False,False,False,False,False,False,False
