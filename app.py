@@ -29,4 +29,5 @@ fig.update_layout(yaxis={"categoryorder": "total ascending"})
 c2.plotly_chart(fig, use_container_width=True)
 
 st.subheader("Jobs")
-st.dataframe(df[["title", "company", "city", "search_role"]])
+table = df[["title", "company", "city", "search_role"]].fillna("Not listed")
+st.dataframe(table, hide_index=True)
